@@ -1,0 +1,6 @@
+{
+  "appId": "com.haichien.game",
+  "appName": "Hai Chien",
+  "webDir": "www",
+  "ios": { "contentInset": "never" }
+}
